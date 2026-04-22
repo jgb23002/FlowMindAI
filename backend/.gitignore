@@ -1,0 +1,18 @@
+.env
+.env.local
+*.pyc
+__pycache__/
+*.egg-info/
+dist/
+build/
+.DS_Store
+.vscode/
+.idea/
+
+# Gmail API credentials (NEVER commit these)
+credentials.json
+credentials.json.tmp
+token.json
+
+# Database
+*.db
