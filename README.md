@@ -405,9 +405,6 @@ Contributions welcome! Areas for enhancement:
 
 MIT License - See LICENSE file for details
 
-## 👤 Author
-
-Created by Jiya Gorasiya
 
 ---
 
